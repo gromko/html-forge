@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=HTML Forge
+Exec=python3 htmlforge.py
+Icon=/home/mx-linux/Завантажене/html-forge/icon.png
+Comment=
+Path=/home/mx-linux/Завантажене/html-forge
+Terminal=false
+StartupNotify=false
